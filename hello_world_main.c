@@ -112,8 +112,8 @@ char *remove_html(char *s)
 #include "esp_http_client.h"
 #include "esp_crt_bundle.h"
 
-#define WIFI_SSID   "ATTvrnPBFU"
-#define WIFI_PASS   "v7rjp6cm+2mz"
+#define WIFI_SSID   ""  
+#define WIFI_PASS   ""
 #define URL         "https://www.catholicireland.net/readings/"
 #define OUT_PATH    "/spiffs/readings.txt"
 /* Regex seen by the engine:  citation\\":\\"([^\]*)\\",\\"verses\\"  */
